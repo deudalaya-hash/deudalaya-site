@@ -11,6 +11,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="stylesheet" href="ecosystem-gateway.css">
 <link rel="stylesheet" href="install-button-motion.css">
+<link rel="stylesheet" href="ios-install-banner.css">
 <script id="deudalayaPwaCapture">
 (function(){
   if(window.__deudalayaPwaCaptureBound)return;
@@ -225,6 +226,7 @@ html:not(.deudalaya-install-required) #deudalayaInstallLanding{display:none!impo
     <p class="deudalaya-install-status" id="deudalayaInstallHint" role="status" aria-live="polite" hidden></p>
   </div>
 </section>
+<div id="iosInstallBannerRoot" hidden></div>
 <script src="ecosystem-gateway.js" defer></script>
 <div class="launch-splash door-splash" id="launchSplash" aria-label="देउडालय ढोका खुल्दैछ"><div class="entry-door-panel entry-door-left"><span class="entry-door-knocker">देउडा</span></div><div class="entry-door-panel entry-door-right"><span class="entry-door-knocker">लय</span></div><div class="door-splash-seam" aria-hidden="true"></div></div>
 <div class="app">
@@ -2683,4 +2685,5 @@ document.querySelectorAll('.deuda-song-audio').forEach(function(songAudio){
 </script>
 <script src="shabdalaya-poetry-data.js"></script>
 <script src="shabdalaya-poetry.js"></script>
+<script src="ios-install-banner.js"></script>
 </body></html>

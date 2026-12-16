@@ -1,0 +1,15 @@
+#iosInstallBannerRoot[hidden]{display:none!important}
+.ios-install-banner{position:fixed;z-index:1101;top:calc(env(safe-area-inset-top,0px) + 12px);left:50%;width:min(390px,calc(100vw - 24px));padding:13px 14px 12px;transform:translateX(-50%);border:1px solid #d5b36c88;border-radius:16px;background:linear-gradient(145deg,#201b18f5,#111116f7);color:#f8f5ef;box-shadow:0 12px 34px #0008;backdrop-filter:blur(12px);font:14px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.ios-install-banner__top{display:flex;align-items:center;gap:11px}
+.ios-install-banner__mark{display:grid;width:38px;height:38px;flex:0 0 38px;place-items:center;border:1px solid #e9bd6888;border-radius:12px;background:#e9bd6818;color:#f3ca7d;font-size:22px;font-weight:600}
+.ios-install-banner__heading{display:flex;min-width:0;flex:1;flex-direction:column}
+.ios-install-banner__heading strong{font-size:13px;font-weight:750}
+.ios-install-banner__heading span{color:#c6bcb0;font-size:11px}
+.ios-install-banner__close{display:grid;width:34px;height:34px;flex:0 0 34px;place-items:center;border:1px solid #ffffff20;border-radius:50%;background:#ffffff0a;color:#e9e4dd;font-size:22px;line-height:1;cursor:pointer}
+.ios-install-banner__close:focus-visible,.ios-install-banner__toggle:focus-visible{outline:2px solid #f3ca7d;outline-offset:3px}
+.ios-install-banner__toggle{display:block;margin:10px 0 0 49px;padding:0;border:0;background:transparent;color:#f3ca7d;font-size:12px;font-weight:700;text-align:left;cursor:pointer}
+.ios-install-banner__steps{display:grid;gap:7px;margin:10px 0 0 49px;padding:10px 12px 10px 27px;border-radius:10px;background:#ffffff0a;color:#eee8df;font-size:12px;line-height:1.5}
+.ios-install-banner__steps[hidden]{display:none}
+.ios-install-banner__steps strong{color:#f3ca7d}
+@media(max-width:600px){.ios-install-banner{top:calc(env(safe-area-inset-top,0px) + 8px);width:min(390px,calc(100vw - 20px));padding:11px 12px}.ios-install-banner__steps{margin-left:0}.ios-install-banner__toggle{margin-left:49px}}
+@media(prefers-reduced-motion:reduce){.ios-install-banner *{scroll-behavior:auto!important;transition:none!important}}
