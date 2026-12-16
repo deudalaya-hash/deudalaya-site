@@ -16,6 +16,7 @@ test('the iPhone banner gives Safari Add to Home Screen steps and remembers dism
   assert.match(html, /<div id="iosInstallBannerRoot"[^>]*hidden><\/div>/);
   assert.match(html, /<script src="ios-install-banner\.js"><\/script>/);
   assert.match(styles, /@media\s*\(max-width:\s*600px\)/);
+  assert.match(styles, /\.ios-install-banner\{[^}]*z-index:1000001;/);
 
   const phone = createPage('Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)');
   vm.runInNewContext(script, phone.context);
