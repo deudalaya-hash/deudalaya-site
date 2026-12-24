@@ -10,6 +10,34 @@
   }
   hideTopPostDeleteControl();
 
+  // Keep privacy links available in both sign-up and the profile without changing the install gate.
+  function addPrivacyLinks() {
+    const authForm = document.getElementById('authModal')?.querySelector('form');
+    const profileSummary = document.querySelector('#profilePanel .profile-summary');
+    for (const [parent, accountLink] of [[authForm, false], [profileSummary, true]]) {
+      if (!parent || parent.querySelector('[data-deudalaya-privacy]')) continue;
+      const links = document.createElement('p');
+      links.dataset.deudalayaPrivacy = '';
+      links.style.cssText = 'font-size:13px;line-height:1.6;margin:12px 0 0;';
+      const policy = document.createElement('a');
+      policy.href = 'privacy.html';
+      policy.textContent = 'Privacy Policy';
+      policy.target = '_blank';
+      policy.rel = 'noopener noreferrer';
+      links.appendChild(policy);
+      if (accountLink) {
+        const request = document.createElement('a');
+        request.href = 'privacy.html#account-deletion';
+        request.textContent = 'Request account deletion';
+        request.target = '_blank';
+        request.rel = 'noopener noreferrer';
+        links.append(' · ', request);
+      }
+      parent.appendChild(links);
+    }
+  }
+  addPrivacyLinks();
+
   const profileTable = 'profiles';
   let profileTargetId = null;
   let sharedPosts = [];
